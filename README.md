@@ -1,23 +1,43 @@
 # Panther Dash
 
-**[Play the full game](https://mbb365.github.io/panther-dash-play/)** · [Try just the space bonus](https://mbb365.github.io/panther-dash-space/)
+**[Play the full game](https://mbb365.github.io/panther-dash-play/?test=09)** · [Try just the space bonus](https://mbb365.github.io/panther-dash-space/?test=09)
 
 Press **Play** to start the chase. The space encounter is part of the run.
 
 Hold **Space** to fly and click to throw. On a touchscreen, hold the left side to fly and tap the right side to throw.
 
-## TEST 08 · Run 03 checklist
+## TEST 09 · Marco’s playthrough
+
+Copy these checks into a GitHub issue or your notes. Tick each box as you go. For a problem, include the ID, device and what you saw. If you still see TEST 08 in the tab title, reload the page.
+
+- [ ] **09-01 · Cat pickup.** Watch the cat on the rug through first contact. The same sleeping pose should stay put until the lift, with one cat visible. Try both coats across runs.
+- [ ] **09-02 · Running route.** Run past the old ramp sections. Check for clear ground, free flight and no invisible barriers or long empty stretches.
+- [ ] **09-03 · Spacing.** Try a stretch with walkers, bats, skulls, bells and pickups. They’re 10% closer horizontally. Can you still react at the usual running speed?
+- [ ] **09-04 · Footsteps.** Look for a small shadow and tan dust behind Axel’s heels. Lift off and check that the dust stops.
+- [ ] **09-05 · Background titles.** Compare the carved time-of-day words and the ballgame win with TEST 08. Check that the tighter letters stay readable and don’t overlap.
+- [ ] **09-06 · Space encounter.** Play the ship encounter in a normal run. Compare the sequence with the standalone bonus using the spoiler check below.
+- [ ] **09-07 · Return.** Land and keep running. Check that the forest, controls and normal encounters resume smoothly.
+
+<details>
+<summary>After your first attempt · Encounter timing (spoilers)</summary>
+
+- [ ] **09-08 · Impact.** A single hit knocks a large panel loose. Look for exposed wires and sparks, and read Axel’s speech bubble before the ship moves off.
+- [ ] **09-09 · Escape.** The damaged ship stays in view for about two seconds, then rockets away. The drones enter from the sides once it leaves. Check that a second hit can’t register.
+
+</details>
+
+## Run 03 · Regression checklist
 
 **20 checked · 18 to test**
 
-Checked items passed a local build or browser check. Open boxes need a playthrough, visual review or phone test. Each ID matches the Run 03 playtest notes.
+Checked items passed earlier local or browser checks. Open boxes still need a playthrough, visual review or phone test. The IDs match across both builds.
 
 <details>
 <summary>Show the playtest checklist (spoilers)</summary>
 
 ### Opening scene
 
-- [x] R3-01 · The sleeping cat sits squarely on the patterned rug.
+- [x] R3-01 · Both cats keep the same sleeping pose on the rug through the first touch. The pose changes when the alien lifts the cat.
 - [ ] R3-02 · Reload and press Play as soon as it appears. Check the first click on desktop and the first tap on a phone.
 
 ### Jungle
@@ -43,8 +63,8 @@ Checked items passed a local build or browser check. Open boxes need a playthrou
 
 - [x] R3-16 · The impact dislodges a large riveted panel from the underside of the ship.
 - [ ] R3-17 · Look for exposed wiring and machinery. Check the damage again on the next encounter in the same full run.
-- [x] R3-18 · The ship rockets away immediately on impact, skipping the bay animation.
-- [x] R3-19 · Drones enter from opposite edges after the ship leaves.
+- [x] R3-18 · The damaged ship holds for two seconds while Axel reacts, then rockets away without a bay animation.
+- [x] R3-19 · The drones come in from opposite edges after the ship exits.
 
 ### Helmet and landing
 
@@ -54,7 +74,7 @@ Checked items passed a local build or browser check. Open boxes need a playthrou
 
 ### Obstacles and working aliens
 
-- [x] R3-23 · The rope gate, target and collision have been removed from the running route.
+- [x] R3-23 · The rope gate and the ramp courses are gone. The running route no longer locks flight.
 - [ ] R3-24 · Hit an alien mid-job. Check the whole body tips over and the torso reaches the ground.
 - [ ] R3-25 · Watch the mechanic, ice-cream seller and sweeper land with their tools. Flag props that vanish or hover.
 
@@ -67,8 +87,8 @@ Checked items passed a local build or browser check. Open boxes need a playthrou
 ### Lettering
 
 - [ ] R3-29 · Compare the scale, backward lean and carved edges of the level text with PAUSED.
-- [x] R3-30 · BALLGAME WON! has large, closely spaced rows of carved letters with a backward lean.
-- [x] R3-31 · Time-of-day titles have sharp carved edges and even spacing, including the longest words.
+- [x] R3-30 · Both rows of the carved victory title have tighter letter spacing and a backward lean.
+- [x] R3-31 · The carved time-of-day titles have tighter gaps without stretching the letters back to fill the screen.
 
 ### Death and results
 
@@ -80,7 +100,7 @@ Checked items passed a local build or browser check. Open boxes need a playthrou
 
 ### Ship encounter
 
-- [x] R3-37 · One unprompted hit knocks the panel loose and sends the ship away. The next wave starts once it leaves.
+- [x] R3-37 · One unprompted hit knocks the panel loose. The damage stays visible during Axel’s reaction. The next wave waits for the ship to leave.
 
 ### Revive choices
 
